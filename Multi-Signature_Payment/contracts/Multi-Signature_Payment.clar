@@ -216,7 +216,6 @@
         (ok (get amount transaction))
     )
 )
-
 ;; Deposit funds to the contract
 (define-public (deposit (amount uint))
     (begin
