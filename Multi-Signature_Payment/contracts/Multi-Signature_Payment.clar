@@ -113,7 +113,6 @@
         (ok (map-delete authorized-signers signer-to-remove))
     )
 )
-
 ;; Set the required number of signatures
 (define-public (set-required-signatures (new-required uint))
     (begin
