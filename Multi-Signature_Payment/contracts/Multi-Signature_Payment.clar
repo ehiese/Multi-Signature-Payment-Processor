@@ -193,7 +193,6 @@
         )
     )
 )
-
 ;; Execute a transaction if it has enough signatures
 (define-public (execute-transaction (tx-id uint))
     (let
