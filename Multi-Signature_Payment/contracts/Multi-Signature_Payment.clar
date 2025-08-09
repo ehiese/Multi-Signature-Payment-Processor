@@ -240,7 +240,6 @@
         (ok true)
     )
 )
-
 ;; Get transaction details with signature status
 (define-read-only (get-transaction-details (tx-id uint))
     (let
