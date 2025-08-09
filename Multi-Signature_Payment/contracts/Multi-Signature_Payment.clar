@@ -223,7 +223,6 @@
         (stx-transfer? amount tx-sender (as-contract tx-sender))
     )
 )
-
 ;; Emergency function to revoke a transaction (requires majority consensus)
 (define-public (revoke-transaction (tx-id uint))
     (let
