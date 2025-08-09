@@ -121,7 +121,6 @@
         (ok (var-set required-signatures new-required))
     )
 )
-
 ;; Create a new transaction proposal
 (define-public (propose-transaction (recipient principal) (amount uint) (memo (string-ascii 50)))
     (let
