@@ -157,7 +157,6 @@
         (ok tx-id)
     )
 )
-
 ;; Sign a transaction
 (define-public (sign-transaction (tx-id uint))
     (let
